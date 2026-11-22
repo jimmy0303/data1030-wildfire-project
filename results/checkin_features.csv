@@ -1,0 +1,16 @@
+feature,type,unit,reason
+temp_max_mean_7d,numeric,degrees C,recent heat
+precipitation_sum_7d,numeric,mm,recent rain
+wind_speed_max_7d,numeric,m/s,wind that may affect fire spread
+wind_gust_max_7d,numeric,m/s,short periods of strong wind
+et0_sum_7d,numeric,mm,recent water demand from the air
+rh_min_mean_7d,numeric,%,recent humidity
+vpd_max_7d,numeric,kPa,how dry the air was
+dry_days_7d,numeric,days,days with less than 1 mm of rain
+previous_day_temp_max,numeric,degrees C,heat on the day before discovery
+previous_day_rh_min,numeric,%,humidity on the day before discovery
+latitude,numeric,degrees north,fire location
+longitude,numeric,degrees east,fire location
+cell_elevation_m,numeric,m,height at the weather request location
+state,categorical,state code,broad differences between locations
+month,categorical,month number,season of discovery
