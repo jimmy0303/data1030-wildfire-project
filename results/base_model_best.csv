@@ -1,0 +1,11 @@
+task,model,params,val_f1,val_average_precision
+four class,logistic regression,{'C': np.float64(0.1)},0.2830947100965771,
+four class,decision tree,{'max_depth': 20},0.29446040694131265,
+four class,random forest,"{'max_depth': 30, 'max_features': 0.7}",0.33206649941333355,
+four class,xgboost,"{'max_depth': 10, 'n_estimators': 100}",0.35469923698813394,
+four class,baseline,{},0.18789436784295396,
+binary,logistic regression,{'C': np.float64(10.0)},0.3078771695594125,0.2296814719411206
+binary,decision tree,{'max_depth': 10},0.30483147932923793,0.23192502390608016
+binary,random forest,"{'max_depth': 10, 'max_features': 0.5}",0.35246053853296194,0.2765744807625982
+binary,xgboost,"{'max_depth': 5, 'n_estimators': 300}",0.35610766045548653,0.28500371344300757
+binary,baseline,{},0.23777792439137033,0.13493073755147886

@@ -1,0 +1,53 @@
+task,model,params,train_f1,val_f1
+four class,logistic regression,{'C': np.float64(0.001)},0.2847640654649897,0.2720399300592071
+four class,logistic regression,{'C': np.float64(0.01)},0.2889638173221085,0.28111280714049314
+four class,logistic regression,{'C': np.float64(0.1)},0.28992828836561,0.2830947100965771
+four class,logistic regression,{'C': np.float64(1.0)},0.29022966942231393,0.28246884708881204
+four class,logistic regression,{'C': np.float64(10.0)},0.29029424132393583,0.28198753094699835
+four class,logistic regression,{'C': np.float64(100.0)},0.29005268299878967,0.2821328812896119
+four class,logistic regression,{'C': np.float64(1000.0)},0.28987536032985595,0.28189831336980403
+four class,decision tree,{'max_depth': 3},0.2431429445592799,0.2254030904693746
+four class,decision tree,{'max_depth': 5},0.29506378517718357,0.26810871670106595
+four class,decision tree,{'max_depth': 10},0.3489736626024019,0.2697823389970703
+four class,decision tree,{'max_depth': 20},0.8015358638835668,0.29446040694131265
+four class,random forest,"{'max_depth': 3, 'max_features': 0.3}",0.2839396112816235,0.26566964429746986
+four class,random forest,"{'max_depth': 3, 'max_features': 0.5}",0.28244299809205065,0.26218554687695617
+four class,random forest,"{'max_depth': 3, 'max_features': 0.7}",0.27881381509217834,0.2630411586587242
+four class,random forest,"{'max_depth': 10, 'max_features': 0.3}",0.502058422235271,0.3215134721930842
+four class,random forest,"{'max_depth': 10, 'max_features': 0.5}",0.5160152667173286,0.3270937758278369
+four class,random forest,"{'max_depth': 10, 'max_features': 0.7}",0.5165090141623734,0.32798596581292205
+four class,random forest,"{'max_depth': 30, 'max_features': 0.3}",0.9634353518292383,0.3223803883760218
+four class,random forest,"{'max_depth': 30, 'max_features': 0.5}",0.9643585482943565,0.3310224064405946
+four class,random forest,"{'max_depth': 30, 'max_features': 0.7}",0.9647526600779126,0.33206649941333355
+four class,xgboost,"{'max_depth': 3, 'n_estimators': 100}",0.3442566109032099,0.30532928565985573
+four class,xgboost,"{'max_depth': 3, 'n_estimators': 300}",0.39649348496113856,0.3261297546450982
+four class,xgboost,"{'max_depth': 5, 'n_estimators': 100}",0.4302381767190872,0.32911793191158634
+four class,xgboost,"{'max_depth': 5, 'n_estimators': 300}",0.5386452328413411,0.34187519518292314
+four class,xgboost,"{'max_depth': 10, 'n_estimators': 100}",0.7731131921712232,0.35469923698813394
+four class,xgboost,"{'max_depth': 10, 'n_estimators': 300}",0.903737530022459,0.3399983210323465
+binary,logistic regression,{'C': np.float64(0.001)},0.2681873029465572,0.3010642390050006
+binary,logistic regression,{'C': np.float64(0.01)},0.2719241888853196,0.30488289003572844
+binary,logistic regression,{'C': np.float64(0.1)},0.2706748762525655,0.3066044029352902
+binary,logistic regression,{'C': np.float64(1.0)},0.2700136776892751,0.3074252136752137
+binary,logistic regression,{'C': np.float64(10.0)},0.2703615814664361,0.3078771695594125
+binary,logistic regression,{'C': np.float64(100.0)},0.27035935364579144,0.3078154174446519
+binary,logistic regression,{'C': np.float64(1000.0)},0.2703158910055462,0.3078154174446519
+binary,decision tree,{'max_depth': 3},0.2506018657839302,0.2867159133592087
+binary,decision tree,{'max_depth': 5},0.2929547844374343,0.30176355323318094
+binary,decision tree,{'max_depth': 10},0.37640828617413424,0.30483147932923793
+binary,decision tree,{'max_depth': 20},0.7244833625218914,0.27560106856634015
+binary,random forest,"{'max_depth': 3, 'max_features': 0.3}",0.2694660274425525,0.30131418506977375
+binary,random forest,"{'max_depth': 3, 'max_features': 0.5}",0.26983349657198824,0.30220803405160945
+binary,random forest,"{'max_depth': 3, 'max_features': 0.7}",0.26785348045448953,0.30024148108398174
+binary,random forest,"{'max_depth': 10, 'max_features': 0.3}",0.46619505972399394,0.3446337607588266
+binary,random forest,"{'max_depth': 10, 'max_features': 0.5}",0.48797292396953945,0.35246053853296194
+binary,random forest,"{'max_depth': 10, 'max_features': 0.7}",0.4909469048201615,0.34722739114253814
+binary,random forest,"{'max_depth': 30, 'max_features': 0.3}",0.9559546144911999,0.19486768243785085
+binary,random forest,"{'max_depth': 30, 'max_features': 0.5}",0.9580087742859701,0.23329470838161454
+binary,random forest,"{'max_depth': 30, 'max_features': 0.7}",0.9586954573962907,0.23963828183873398
+binary,xgboost,"{'max_depth': 3, 'n_estimators': 100}",0.3346232860350676,0.3397649789641665
+binary,xgboost,"{'max_depth': 3, 'n_estimators': 300}",0.3691193028834386,0.3447863758589782
+binary,xgboost,"{'max_depth': 5, 'n_estimators': 100}",0.39215091286097203,0.3548640578343549
+binary,xgboost,"{'max_depth': 5, 'n_estimators': 300}",0.4957132584766857,0.35610766045548653
+binary,xgboost,"{'max_depth': 10, 'n_estimators': 100}",0.7187758478081059,0.3476491862567812
+binary,xgboost,"{'max_depth': 10, 'n_estimators': 300}",0.8763326226012793,0.29577892499240815
