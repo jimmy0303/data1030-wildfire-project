@@ -21,7 +21,7 @@ counts.plot.bar(ax=axes[1], color=colors, rot=0)
 axes[1].set_xlabel('size class')
 axes[1].set_ylabel('number of fires')
 axes[1].set_title('number of fires per size class')
-plt.savefig('../figures/1_size_class.png', dpi=200, bbox_inches='tight')
+plt.savefig('../figures/1_size_class.png', dpi=300, bbox_inches='tight')
 plt.close()
 
 
@@ -35,7 +35,7 @@ for ax, col in zip(axes.ravel(), weather):
 axes[2, 3].axis('off')
 plt.suptitle('features by size class')
 plt.tight_layout()
-plt.savefig('../figures/2_boxplots.png', dpi=200, bbox_inches='tight')
+plt.savefig('../figures/2_boxplots.png', dpi=300, bbox_inches='tight')
 plt.close()
 
 
@@ -54,7 +54,7 @@ for ax, col in zip(axes.ravel(), ['fire_cause', 'state', 'landowner_category', '
     ax.set_ylabel('')
 axes[0, 1].legend(title='size class', bbox_to_anchor=(1.02, 1), loc='upper left')
 plt.tight_layout()
-plt.savefig('../figures/3_categorical.png', dpi=200, bbox_inches='tight')
+plt.savefig('../figures/3_categorical.png', dpi=300, bbox_inches='tight')
 plt.close()
 
 
@@ -72,5 +72,5 @@ for ax, col in zip(axes[1:], ['month', 'year']):
     ax.set_title(f'size class balance per {col}')
 axes[2].legend(title='size class', bbox_to_anchor=(1.02, 1), loc='upper left')
 plt.tight_layout()
-plt.savefig('../figures/4_temporal.png', dpi=200, bbox_inches='tight')
+plt.savefig('../figures/4_temporal.png', dpi=300, bbox_inches='tight')
 plt.close()
