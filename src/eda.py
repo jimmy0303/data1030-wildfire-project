@@ -57,7 +57,7 @@ def size_boxplots(cols, nrows, ncols, figsize, headline, filename):
     plt.close()
 
 with plt.rc_context({'font.size': 16}):
-    size_boxplots(['previous_day_temp_max', 'rh_min_mean_7d', 'vpd_max_7d', 'precipitation_sum_7d'],
+    size_boxplots(['previous_day_temp_max', 'rh_min_mean_7d', 'precipitation_sum_7d', 'wind_speed_max_7d'],
                   1, 4, (20, 5.5), 'Larger fires follow hotter, drier weeks',
                   '../figures/2_boxplots.png')
     size_boxplots(weather, 3, 4, (20, 14), 'All continuous features by size class (outliers hidden)',
