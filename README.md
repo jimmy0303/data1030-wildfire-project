@@ -4,16 +4,17 @@ We study reported wildfire size in 11 western U.S. states from 2020 through 2025
 
 ## Reproduce the analysis
 
-Use the full project checkout for the final model scripts and environment file. The environment pins Python 3.14.6, pandas 3.0.3, NumPy 2.4.6, scikit-learn 1.9.0, matplotlib 3.11.0, XGBoost 3.2.0, tqdm 4.70.1, and SHAP 0.52.0. [Project repository](https://github.com/jimmy0303/data1030-wildfire-project)
+The environment pins Python 3.14.6, pandas 3.0.3, NumPy 2.4.6, scikit-learn 1.9.0, matplotlib 3.11.0, XGBoost 3.2.0, tqdm 4.70.1, and SHAP 0.52.0.
 
-Run these commands from the project root with the saved `data/processed/wildfire_dataset.csv`:
+To reproduce model selection and test scores, run these commands from the project root with the saved `data/processed/wildfire_dataset.csv`:
 
 ```sh
 conda env create -f environment.yml
 conda activate wildfire-data
 python src/tune_model.py
-python src/model_comparison_results.py
 ```
+
+The tuning script saves the fitted models locally in `results/models/`. These files are large, so the repository excludes that folder.
 
 To recreate the EDA figures, run `python eda.py` from `src/`. To rebuild the dataset, run `python src/collect_fires.py`, `python src/pull_weather.py`, and `python src/merge_weather.py` from the project root. The scripts reuse saved inputs when available.
 
@@ -21,11 +22,15 @@ To recreate the EDA figures, run `python eda.py` from `src/`. To rebuild the dat
 
 We use 15 inputs covering location, month, elevation, and weather from the seven complete days before discovery. Each training fold fits the numeric scaling and one-hot encoding. Reported size and final acreage are left out of the predictors.
 
-We compare regularized logistic regression, decision trees, random forests, and XGBoost using four expanding time-based folds in 2020–2024 and three random seeds (0, 42, and 84). XGBoost uses early stopping. We use macro-F1 for the four-class task and F1 for the 10-acre task. The baselines predict the most common class for the four-class task and always predict C/D+ for the binary task. The saved comparison ranks models by CV score and includes scores for all four models on fires discovered from January 8, 2025 onward.
+We compare regularized logistic regression, decision trees, random forests, and XGBoost using four expanding time-based folds in 2020–2024 and three random seeds (0, 42, and 84). XGBoost uses early stopping. We use macro-F1 for the four-class task and F1 for the 10-acre task. The baselines predict the most common class for the four-class task and always predict C/D+ for the binary task. For each task and seed, we select the best model by CV score and evaluate that model on fires discovered from January 8, 2025 onward.
 
 ## Files
 
-The data and field definitions are in `data/`. The validation results are in `results/tune_cv_results.csv`, and the 2025 comparison is in `results/final_test_scores.csv`. The `figures/` folder contains the EDA plots, confusion matrices, feature importance plots, and SHAP examples. The midterm report is `report/Data1030.pdf`.
+The raw data and field definitions are in `data/`. The [processed wildfire dataset](data/processed/wildfire_dataset.csv) is ready to use for modeling.
+
+The [CV results](results/tune_cv_results.csv) and [2025 test scores](results/tune_test_scores.csv) are saved in `results/`. The [final presentation](report/Final%20Presentation.pdf) contains the updated confusion matrices and SHAP plots. The [midterm report](report/Data1030.pdf) describes the data and EDA.
+
+`src/model_comparison_results.py`, `results/final_test_scores.csv`, and the `final_*` figures in `figures/` document the earlier comparison. That script evaluates all four model families on the test set.
 
 ## Sources
 
